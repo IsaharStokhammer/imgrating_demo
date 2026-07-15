@@ -204,3 +204,4 @@ def get_graph():
             return {"nodes": nodes, "relationships": relationships}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+        

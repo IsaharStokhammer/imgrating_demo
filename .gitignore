@@ -68,3 +68,5 @@ Desktop.ini
 neo4j-data/
 data/databases/
 data/transactions/
+
+neo4j-migrations.properties
