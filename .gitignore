@@ -69,4 +69,4 @@ neo4j-data/
 data/databases/
 data/transactions/
 
-neo4j-migrations.properties
+# neo4j-migrations.properties
