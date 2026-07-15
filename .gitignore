@@ -1,0 +1,70 @@
+# ===========================
+#  Python / Backend
+# ===========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+*.env
+!.env.example
+
+# ===========================
+#  Node.js / Frontend
+# ===========================
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===========================
+#  IDEs & Editors
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ===========================
+#  OS
+# ===========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===========================
+#  Neo4j / Database
+# ===========================
+*.dump
+neo4j-data/
+data/databases/
+data/transactions/
